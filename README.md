@@ -4,6 +4,8 @@
 
 Give Claude, Cursor or any MCP client six free offline tools that explain, configure and check a Quiet File Team (several bots sharing one computer through files). Nothing leaves your machine: no network calls, no file reads, no paid APIs.
 
+> **Not a file organizer or hosted service:** it does not rename files or install shell scripts automatically — it explains, configures, and checks a Quiet File Team from inputs you supply. **Quickstart:** `uvx quiet-file-team-mcp` · [Product page](https://pandafederation.com/quiet-file-team-mcp/). **Pricing:** 100% free (MIT, offline, no API key or signup).
+
 [![PyPI](https://img.shields.io/pypi/v/quiet-file-team-mcp)](https://pypi.org/project/quiet-file-team-mcp/)
 [![Latest Release](https://img.shields.io/github/v/release/pandadad0214/quiet-file-team-mcp?label=latest%20release)](https://github.com/pandadad0214/quiet-file-team-mcp/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
