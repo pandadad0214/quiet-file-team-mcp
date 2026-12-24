@@ -39,6 +39,7 @@ packages = ["src/quiet_file_team_mcp"]
 
 [dependency-groups]
 dev = [
+  "pytest>=8.0",
   "ruff==0.17.3",
 ]
 
